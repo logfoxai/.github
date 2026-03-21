@@ -2,7 +2,7 @@
 
 # <img src="https://raw.githubusercontent.com/logfoxai/logfoxai/main/assets/logo.png" alt="Logfox" width="320" />
 
-**Logging for developers.** Ingest → detect → alert. No more drowning in log soup.
+**Turn noisy logs into actionable issues.**
 
 ### [**logfox.ai**](https://logfox.ai)
 
