@@ -1,6 +1,10 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/logfoxai/logfoxai/main/assets/logo.png" alt="Logfox" width="320" />
+<picture>
+  <source srcset="assets/logfox-logo-light.svg" media="(prefers-color-scheme: light)">
+  <source srcset="assets/logfox-logo-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/logfox-logo-light.svg" alt="Logfox" width="320">
+</picture>
 
 **Turn noisy logs into actionable issues.**
 
