@@ -41,13 +41,13 @@ AI-powered software monitoring, with automatic investigations and merge-ready fi
 
 Logfox runs on tools we wrote ourselves and maintain in public.
 
-- [**Callspec**](https://callspec.logfox.ai): Spec-first TypeScript RPC. SDK, docs, OpenAPI, and MCP from one route definition.
-- [**AutoRel**](https://github.com/mhweiner/autorel): Automated semantic releases from conventional commits.
+- [**callspec**](https://callspec.logfox.ai): Spec-first TypeScript RPC. SDK, docs, OpenAPI, and MCP from one route definition.
+- [**autorel**](https://github.com/mhweiner/autorel): Automated semantic releases from conventional commits.
 - [**brek**](https://github.com/mhweiner/brek): Structured, typed config for TypeScript.
 - [**kizu**](https://github.com/mhweiner/kizu): A fast, defensive TypeScript test runner.
-- [**busker**](https://busker.logfox.ai): Figma-style mocks on your page. Busker runs the cursor demo.
-- [**Runtyp**](https://github.com/logfoxai/runtyp): Runtime types for TypeScript and JavaScript.
-- [**Castellan**](https://github.com/logfoxai/castellan): Rollouts, rollback, and a live dashboard for docker-compose.
+- [**busker**](https://busker.logfox.ai): Figma-style mocks on your page, with busker running the cursor demo.
+- [**runtyp**](https://github.com/logfoxai/runtyp): Runtime types for TypeScript and JavaScript.
+- [**castellan**](https://github.com/logfoxai/castellan): Rollouts, rollback, and a live dashboard for docker-compose.
 - [**open-prs**](https://github.com/logfoxai/open-prs): Pull requests across a GitHub org, with live CI status.
 
 [logfox.ai/open-source](https://logfox.ai/open-source)
